@@ -75,3 +75,4 @@ Use File, Import, Configuration in 2026 and point it at the exported configurati
 Allplan is a registered trademark of Nemetschek SE. This page describes the Windows release of Nemetschek Allplan 2026 and is provided for reference by the vendor's release documentation. Version numbers and dates reflect published release notes.
 
 <!-- m:11c0a6d8bf -->
+
